@@ -1,0 +1,20 @@
+{
+  "name": "@clariprompt/ai",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "license": "Apache-2.0",
+  "description": "Local AI feature execution and provider adapters; no accounts, billing or hosted infrastructure.",
+  "exports": {
+    "./*": "./src/*.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit -p .",
+    "test": "node ../../scripts/run-tests.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "1.8.0",
+    "@clariprompt/shared": "*",
+    "zod": "4.6.7"
+  }
+}

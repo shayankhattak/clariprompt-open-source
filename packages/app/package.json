@@ -1,0 +1,28 @@
+{
+  "name": "@clariprompt/app",
+  "version": "0.1.0",
+  "private": true,
+  "description": "The ClariPrompt app itself, shared by the desktop app and the browser app: screens (React), the live-call engine and audio capture. Each host supplies its own storage, sign-in and windows through the bridge.",
+  "type": "module",
+  "exports": {
+    "./ui/*": "./src/ui/*.tsx",
+    "./*": "./src/*.ts",
+    "./ui/icons": "./src/ui/icons.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit -p .",
+    "test": "node ../../scripts/run-tests.mjs"
+  },
+  "dependencies": {
+    "@clariprompt/shared": "*",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "@types/ws": "8.18.2",
+    "ws": "8.23.1"
+  }
+}

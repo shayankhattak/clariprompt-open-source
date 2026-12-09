@@ -1,0 +1,27 @@
+node_modules/
+dist/
+data/
+*.log
+.test-dist/
+.data/
+.build-tmp/
+shots/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+release/
+
+# Local editor, compiler and document-generation caches
+.DS_Store
+Thumbs.db
+*.tsbuildinfo
+__pycache__/
+*.py[cod]
+.render-profile/
+
+# Business documents (investment pack, financials) and audit screenshots: kept out of the code repo.
+# Back them up separately (e.g. Google Drive).
+business-documentation/
+audits/

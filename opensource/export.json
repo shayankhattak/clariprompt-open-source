@@ -1,0 +1,26 @@
+{
+  "directories": [
+    "packages/shared/src", "packages/shared/test",
+    "packages/app/src", "packages/app/test", "packages/app/assets",
+    "packages/ai/src", "packages/ai/test",
+    "apps/desktop/src", "apps/desktop/test", "apps/desktop/assets", "apps/desktop/build",
+    ".github/ISSUE_TEMPLATE", "opensource", "third_party"
+  ],
+  "files": [
+    "README.md", "LICENSE", "NOTICE", "THIRD_PARTY_NOTICES.md", "CONTRIBUTING.md", "SECURITY.md", "CODE_OF_CONDUCT.md", "ROADMAP.md",
+    ".gitignore", ".gitattributes", "tsconfig.base.json", "eslint.config.mjs",
+    "packages/shared/package.json", "packages/shared/tsconfig.json",
+    "packages/app/package.json", "packages/app/tsconfig.json",
+    "packages/ai/package.json", "packages/ai/tsconfig.json",
+    "apps/desktop/package.json", "apps/desktop/tsconfig.json", "apps/desktop/build.mjs", "apps/desktop/electron-builder.config.cjs",
+    "apps/desktop/scripts/start.mjs", "apps/desktop/scripts/package.mjs", "apps/desktop/scripts/make-icon.mjs", "apps/desktop/scripts/e2e-local.mjs", "apps/desktop/scripts/smoke-packaged.mjs", "apps/desktop/scripts/install-local.mjs",
+    "scripts/run-tests.mjs", "scripts/verify-architecture.mjs", "scripts/prepare-open-source.mjs",
+    "docs/privacy.md", "docs/local-development.md", "docs/provider-adapters.md", "docs/migration.md", "docs/releases.md", "docs/security-dependencies.md",
+    ".github/PULL_REQUEST_TEMPLATE.md", ".github/dependabot.yml"
+  ],
+  "templates": {
+    "opensource/package.json": "package.json",
+    "opensource/ci.yml": ".github/workflows/ci.yml",
+    "opensource/release.yml": ".github/workflows/release.yml"
+  }
+}

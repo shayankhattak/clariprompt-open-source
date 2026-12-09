@@ -1,0 +1,34 @@
+# Monthly update pull requests, grouped so they arrive as one PR per ecosystem instead of one per package.
+# Security fixes are not held back by any of this: Dependabot security updates open on their own as soon
+# as an advisory is published.
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: monthly
+    open-pull-requests-limit: 3
+    # Give a new release a week before proposing it: most bad or hijacked releases are pulled within days.
+    cooldown:
+      default-days: 7
+    groups:
+      minor-and-patch:
+        update-types: [minor, patch]
+    ignore:
+      # Major versions are deliberate upgrades (the Node types must match the Node 24 runtime; React and
+      # react-dom have to move together), not routine maintenance.
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    cooldown:
+      default-days: 7
+    groups:
+      actions:
+        patterns: ["*"]
+        update-types: [minor, patch]
+    ignore:
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]

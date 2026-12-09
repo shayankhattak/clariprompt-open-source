@@ -1,0 +1,44 @@
+/* Shared brand and semantic tokens. Both product surfaces consume this source. */
+:root {
+  color-scheme: dark;
+  --bg: #0b0d14;
+  --bg-2: #10131d;
+  --sidebar: #0e1019;
+  --surface: #151824;
+  --surface-2: #1d2131;
+  --surface-3: #2b3045;
+  --input: #0f121c;
+  --line: #2b3043;
+  --line-2: #474e67;
+  --text: #f0f2f7;
+  --text-2: #c2c9d6;
+  --muted: #9ca8bc;
+  --brand: #7856e8;
+  --brand-hi: #c3b4ff;
+  --brand-soft: #26213e;
+  --brand-line: #8d77d3;
+  --teal: #79dbc8;
+  --teal-soft: #173931;
+  --gradient: linear-gradient(125deg, #8157ec, #6758df 62%, #5573dd);
+  --me: #c3b4ff;
+  --them: #79dbc8;
+  --success: #79dbc8;
+  --success-soft: #173931;
+  --warn: #f3cd83;
+  --warn-soft: #392e1d;
+  --danger: #ffaaaa;
+  --danger-soft: #3f242b;
+  --r: 10px;
+  --r-lg: 16px;
+  --shadow: 0 10px 32px #0003, inset 0 1px 0 #ffffff04;
+  --shadow-sm: 0 2px 8px #0002;
+  --font: 'Segoe UI Variable Text', 'Segoe UI', system-ui, sans-serif;
+  --font-display: 'Segoe UI Variable Display', 'Segoe UI', system-ui, sans-serif;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+}

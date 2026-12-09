@@ -1,0 +1,49 @@
+{
+  "name": "clariprompt-open-source",
+  "version": "0.2.0",
+  "private": true,
+  "license": "Apache-2.0",
+  "description": "A local AI call assistant using your own provider keys; no hosted backend required.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/shayankhattak/clariprompt-open-source.git"
+  },
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "npm run start -w @clariprompt/desktop",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present",
+    "build": "npm run build --workspaces --if-present",
+    "lint": "eslint \"apps/*/src/**/*.{ts,tsx}\" \"packages/*/src/**/*.{ts,tsx}\" --max-warnings=0",
+    "verify:architecture": "node scripts/verify-architecture.mjs",
+    "check": "npm run lint && npm run verify:architecture && npm run typecheck && npm test && npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.2",
+    "esbuild": "0.28.2",
+    "eslint": "10.16.0",
+    "eslint-plugin-react-hooks": "7.1.1",
+    "typescript": "5.9.3",
+    "typescript-eslint": "8.74.0"
+  },
+  "overrides": {
+    "@electron/rebuild": {
+      "node-gyp": "11.1.0"
+    },
+    "minimatch@>=7.0.0 <11.0.10": "11.0.10",
+    "glob@>=9.0.0 <14.0.6": "14.0.6",
+    "cross-spawn@<7.1.1": "7.1.1",
+    "tar@<8.0.2": "8.0.2"
+  },
+  "allowScripts": {
+    "electron@45.3.2": true,
+    "esbuild@0.28.2": true,
+    "electron-winstaller@5.4.0": false
+  }
+}

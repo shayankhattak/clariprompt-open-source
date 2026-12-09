@@ -1,0 +1,5 @@
+        <!-- Microsoft Store build: "Start with Windows". Store apps can't register themselves at login; this task appears
+             in Windows Settings → Apps → Startup, off until the user turns it on (the app opens that page for them). -->
+        <desktop:Extension Category="windows.startupTask" Executable="app\ClariPrompt.exe" EntryPoint="Windows.FullTrustApplication">
+          <desktop:StartupTask TaskId="ClariPromptStartup" Enabled="false" DisplayName="ClariPrompt" />
+        </desktop:Extension>

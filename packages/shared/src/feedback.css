@@ -1,0 +1,42 @@
+.feedback-surface { padding: clamp(20px, 4vw, 40px); border: 1px solid var(--line, #dce0e6); border-radius: 20px; background: var(--surface, #fff); }
+.feedback-intro { margin: 0 0 24px; line-height: 1.7; }
+.feedback-form { text-align: start; }
+.feedback-form fieldset { padding: 0; margin: 0; border: 0; min-width: 0; }
+.feedback-form legend { font-weight: 650; margin-bottom: 12px; }
+.feedback-types { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 26px; }
+.feedback-type { display: flex; align-items: center; gap: 9px; padding: 12px 14px; border: 1px solid var(--line, #dce0e6); border-radius: 12px; cursor: pointer; font-size: 14px; }
+.feedback-type.selected { border-color: #8a68d8; background: #8a68d810; }
+.feedback-form input[type=radio], .feedback-form input[type=checkbox] { width: 17px; height: 17px; margin: 0; flex-shrink: 0; accent-color: #7856c9; }
+.feedback-field { display: grid; gap: 9px; margin-top: 22px; font-weight: 600; }
+.feedback-form textarea, .feedback-form input[type=email] { box-sizing: border-box; width: 100%; min-width: 0; padding: 13px 15px; color: inherit; background: var(--input, #f8f9fb); border: 1px solid var(--line, #c9ced7); border-radius: 10px; font: inherit; font-weight: 400; }
+.feedback-form textarea { resize: vertical; min-height: 90px; line-height: 1.6; }
+.feedback-form .btn-primary:hover:not(:disabled) { background: #6844cb; color: #fff; }
+.feedback-form :is(input,textarea,button):focus-visible { outline: 3px solid #9772e5; outline-offset: 3px; }
+.feedback-form .small { font-size: 13px; line-height: 1.65; margin-top: 8px; }
+.feedback-count { white-space: nowrap; margin-inline-start: 8px; }
+.feedback-diagnostics { display: flex; align-items: center; gap: 10px; margin-top: 24px; cursor: pointer; }
+.feedback-details { border: 1px solid var(--line, #dce0e6); border-radius: 12px; padding: 14px 18px; font-size: 13px; overflow-wrap: anywhere; }
+.feedback-details div { display: grid; grid-template-columns: minmax(100px, 1fr) 2fr; gap: 12px; padding: 5px 0; }
+.feedback-details dt { color: var(--text-2, #687183); }
+.feedback-details dd { margin: 0; }
+.feedback-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; margin-top: 24px; }
+.feedback-support { border-top: 1px solid var(--line, #dce0e6); padding-top: 18px; margin-top: 24px !important; }
+.feedback-error { padding: 14px; border: 1px solid #d25668; border-radius: 10px; line-height: 1.6; }
+.feedback-success { padding: 36px 12px; text-align: center; }
+.feedback-success h2 { margin: 16px 0 8px; }
+.feedback-success p { margin-bottom: 24px; }
+.feedback-success-mark { display: inline-grid; place-items: center; width: 52px; height: 52px; border-radius: 50%; color: #168775; background: #16877516; font-size: 27px; }
+.feedback-attachment input[type=file] { width: 100%; height: auto; font-weight: 400; padding: 10px; }
+.feedback-image-preview { display: grid; gap: 12px; justify-items: start; margin-block: 16px; }
+.feedback-image-preview img, .feedback-history-image { max-width: 100%; max-height: 320px; object-fit: contain; border: 1px solid var(--line); border-radius: 12px; }
+.feedback-success code, .feedback-history code { overflow-wrap: anywhere; font-size: 12px; }
+.feedback-history { list-style: none; padding: 0; margin: 20px 0; }
+.feedback-history > li { border-block-start: 1px solid var(--line); padding-block: 20px; }
+.feedback-history-message, .status-incident p { white-space: pre-wrap; overflow-wrap: anywhere; }
+.feedback-status { display: inline-block; border: 1px solid var(--line-2); border-radius: 20px; padding: 3px 10px; font-size: 12px; }
+.feedback-status.status-completed { color: var(--teal); }
+.service-status-row { display: flex; justify-content: space-between; gap: 16px; padding-block: 18px; border-block-end: 1px solid var(--line); }
+.service-state { white-space: nowrap; }
+.state-operational { color: var(--teal); }.state-outage, .state-degraded { color: var(--danger); }.state-unknown { color: var(--muted); }
+.status-incident { border-block-start: 1px solid var(--line); padding-block: 20px; }
+@media(max-width: 540px) { .feedback-types { flex-direction: column; } .feedback-details div { grid-template-columns: 1fr; gap: 3px; } }

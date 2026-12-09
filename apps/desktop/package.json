@@ -1,0 +1,49 @@
+{
+  "name": "@clariprompt/desktop",
+  "productName": "ClariPrompt",
+  "version": "0.2.0",
+  "license": "Apache-2.0",
+  "private": true,
+  "description": "ClariPrompt is an AI voice call assistant for work meetings, client calls, interviews, and everyday conversations. It provides live transcription, context-aware response suggestions, organized notes, and post-call summaries to help you communicate clearly and confidently.",
+  "main": "dist/main.js",
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "node build.mjs && node scripts/start.mjs",
+    "selftest": "node build.mjs && node scripts/start.mjs --selftest",
+    "selftest:brain": "node build.mjs && node scripts/start.mjs --selftest-brain",
+    "selftest:suggest": "node build.mjs && node scripts/start.mjs --selftest-suggest",
+    "selftest:summary": "node build.mjs && node scripts/start.mjs --selftest-summary",
+    "selftest:info": "node build.mjs && node scripts/start.mjs --selftest-info",
+    "selftest:history": "node build.mjs && node scripts/start.mjs --selftest-history",
+    "selftest:practice": "node build.mjs && node scripts/start.mjs --selftest-practice",
+    "test:electron": "node build.mjs && node scripts/e2e-local.mjs",
+    "demo": "node build.mjs && node scripts/start.mjs --mock-providers",
+    "package": "node scripts/package.mjs",
+    "package:smoke": "node scripts/smoke-packaged.mjs",
+    "package:store": "node scripts/package.mjs --store",
+    "install:local": "node scripts/install-local.mjs",
+    "uninstall:local": "node scripts/install-local.mjs --uninstall",
+    "icon": "node scripts/make-icon.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "node ../../scripts/run-tests.mjs",
+    "screenshot": "node build.mjs && node scripts/start.mjs"
+  },
+  "dependencies": {
+    "@clariprompt/app": "*",
+    "@clariprompt/shared": "*",
+    "electron-updater": "6.8.11",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "zod": "4.6.7",
+    "@clariprompt/ai": "*"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "@types/ws": "8.18.2",
+    "electron": "45.3.2",
+    "electron-builder": "26.18.1",
+    "ws": "8.23.1"
+  },
+  "author": "ClariPrompt"
+}

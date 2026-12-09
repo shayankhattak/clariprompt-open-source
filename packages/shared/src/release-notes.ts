@@ -1,0 +1,3 @@
+/** Shipped release notes only; callers select a release matching their installed version. */
+export const RELEASE_NOTES = [{ version: '0.1.8', date: '2026-12-01', items: ['release.profileSetup', 'release.callWindow', 'release.appearance'] as const }, { version: '0.1.7', date: '2026-11-29', items: ['release.documents', 'release.reliability', 'release.interface'] as const }, { version: '0.1.6', date: '2026-11-28', items: ['release.workspace', 'release.commitments', 'release.preparation'] as const }, { version: '0.1.5', date: '2026-11-27', items: ['release.feedback', 'release.updates', 'release.status'] as const }] as const;
+export interface ReleaseState { version: string; unread: boolean }
