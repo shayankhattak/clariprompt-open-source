@@ -13,7 +13,7 @@
     "test": "node ../../scripts/run-tests.mjs"
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "1.8.0",
+    "@anthropic-ai/sdk": "1.16.0",
     "@clariprompt/shared": "*",
     "zod": "4.6.7"
   }
